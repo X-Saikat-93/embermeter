@@ -18,7 +18,7 @@
   <img alt="TypeScript" src="https://img.shields.io/badge/typescript-strict-34536b?style=flat-square&logo=typescript&logoColor=ebe2cf&labelColor=1d2124">
   <img alt="Network: none" src="https://img.shields.io/badge/network-none-34536b?style=flat-square&labelColor=1d2124">
   <img alt="Dependencies: 0" src="https://img.shields.io/badge/dependencies-0-34536b?style=flat-square&labelColor=1d2124">
-  <img alt="Tests: 33" src="https://img.shields.io/badge/tests-33%20passing-5d7848?style=flat-square&labelColor=1d2124">
+  <img alt="Tests: 81" src="https://img.shields.io/badge/tests-81%20passing-5d7848?style=flat-square&labelColor=1d2124">
 </p>
 
 <p align="center">
@@ -392,6 +392,15 @@ The loop watch saw the same call three times in a row (say, `npm test` with noth
 Ideas are welcome in [Discussions](https://github.com/X-Saikat-93/embermeter/discussions).
 
 <p align="right"><sub><a href="#top">↑ back to contents</a></sub></p>
+
+## Roadmap
+
+Next on the bench. Each item is open for discussion or a pull request.
+
+- **Heat sensors on macOS and Windows.** ([#7](https://github.com/X-Saikat-93/embermeter/issues/7)) The heat guard and the System tab read Linux `/sys` and `/proc` today.
+- **Export a session report.** ([#8](https://github.com/X-Saikat-93/embermeter/issues/8)) Save the report as JSON or CSV, not only as a card.
+- **Cost history per project.** ([#9](https://github.com/X-Saikat-93/embermeter/issues/9)) Keep spend across sessions for each project, beside the thirty-day view.
+- **Alert sounds and webhooks.** ([#10](https://github.com/X-Saikat-93/embermeter/issues/10)) Optional, off by default, for heat holds, budget lines and loop warnings.
 
 <a id="bench"></a>
 <p align="center"><img src="docs/art/section-bench.svg" alt="VIII. The Workbench" width="880"></p>
